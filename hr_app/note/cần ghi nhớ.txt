@@ -1,0 +1,14 @@
+main.py: file để chạy
+config.py: hằng số, số ngày công chuẩn, %bảo hiểm, tên cửa sổ, đường dẫn DB
+database.py: kết nối sqlite, tạo bảng
+options.py: danh sách lựa chọn cho combobox
+app.py: cửa sổ chính, gắn các tab vào
+ui/
+    form_dialog.py: hộp thoại nhập liệu dùng chung
+    base_tab.py: khung crud chung ( thêm, sửa, xóa....)
+    tab/
+        employees.py: tab nhân viên
+        departments.py: tab phòng ban
+        attendance.py: tab chấm công
+        leaves.py: tab nghỉ phép
+        payroll.py: tab bảng lương
